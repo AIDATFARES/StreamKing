@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import Icon from './Icon';
 import { pricingConfig } from '@/config/pricing';
@@ -136,9 +135,6 @@ export function PlanFinder({ syncUrl = false, headingLevel: H = 'h3' }) {
           <a className="btn btn--wa btn--lg btn--block" href={whatsappUrl(wa)} target="_blank" rel="noopener noreferrer">
             <Icon name="whatsapp" /> Get this plan on WhatsApp<span className="sr-only"> (opens in a new tab)</span>
           </a>
-          <Link href={`/order/?plan=${durationId}&devices=${devices}`} className="btn btn--secondary btn--block">
-            Use the order form <Icon name="arrow" />
-          </Link>
           <p className="finder__note">No card details on this site. The team confirms payment and activation with you in the chat.</p>
         </div>
       </div>
@@ -179,9 +175,6 @@ function PlanCard({ duration, devices, highlighted, badge, features, heading: H 
         <a className={`btn ${highlighted ? 'btn--primary' : 'btn--secondary'} btn--block`} href={whatsappUrl(wa)} target="_blank" rel="noopener noreferrer">
           <Icon name="whatsapp" /> Buy {duration.label}<span className="sr-only"> on WhatsApp (opens in a new tab)</span>
         </a>
-        <Link href={`/order/?plan=${duration.id}&devices=${devices}`} className="plan__order">
-          Or use the order form<span className="sr-only"> for {duration.label}, {screensLabel(devices)}</span>
-        </Link>
       </div>
     </article>
   );

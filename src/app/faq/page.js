@@ -48,8 +48,9 @@ export default function FaqPage() {
       <CtaBand
         title="Still have a question?"
         text="A person answers on WhatsApp at any hour. You can also use the [contact form](/contact/)."
-        primary={{ href: '/free-trial/', label: 'Request a free trial' }}
-        whatsappMessage={whatsappMessages.general}
+        primary={null}
+        whatsappMessage={whatsappMessages.freeTrial}
+        whatsappLabel="Request a free trial"
       />
     </>
   );

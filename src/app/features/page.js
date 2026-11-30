@@ -46,8 +46,9 @@ export default function FeaturesPage() {
         title="Everything you get with StreamKing IPTV"
         lead="StreamKing IPTV combines live TV, an on-demand library, a TV guide and flexible logins in one subscription. Here is what each feature means in daily use, before you look at the [plans](/plans/)."
       />
-      <section className="section">
+      <section className="section" aria-labelledby="overview-title">
         <div className="container">
+          <SectionHead eyebrow="Overview" title="What every StreamKing plan includes" id="overview-title" />
           <CardGrid items={features} cols={4} />
         </div>
       </section>

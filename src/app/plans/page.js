@@ -4,6 +4,7 @@ import Pricing, { PlanFinder } from '@/components/Pricing';
 import ComparisonTable from '@/components/ComparisonTable';
 import FaqAccordion from '@/components/FaqAccordion';
 import Reveal from '@/components/Reveal';
+import WhatsAppButton from '@/components/WhatsAppButton';
 import { CtaBand, JsonLd, PageHero, RichText, SectionHead } from '@/components/ui';
 import { pricingConfig, resellerConfig } from '@/config/pricing';
 import { whatsappMessages } from '@/config/site';
@@ -59,7 +60,7 @@ export default function PlansPage() {
               <h2 id="trial-title">Not ready to choose? Test StreamKing for free</h2>
               <p>Tell us your device and the channels you care about, and the team sends trial access on WhatsApp. No card needed.</p>
             </div>
-            <Link href="/free-trial/" className="btn btn--gold">Request a free trial <Icon name="arrow" /></Link>
+            <WhatsAppButton message={whatsappMessages.freeTrial} variant="gold">Request a free trial</WhatsAppButton>
           </div>
         </div>
       </section>
@@ -143,7 +144,7 @@ export default function PlansPage() {
       <CtaBand
         title="Still deciding between plans?"
         text="Tell the team who watches and on which devices, and they will suggest the right plan. Or start with a [free trial](/free-trial/)."
-        primary={{ href: '/order/', label: 'Open the order form' }}
+        primary={null}
         whatsappMessage={whatsappMessages.general}
       />
     </>

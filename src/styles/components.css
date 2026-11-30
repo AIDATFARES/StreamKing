@@ -88,7 +88,7 @@
 
 .tag {
   display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: var(--r-xs);
-  font-size: 0.74rem; font-weight: 700; letter-spacing: 0.02em;
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em;
   background: rgba(61, 123, 255, 0.16); color: #9cc1ff; border: 1px solid rgba(61, 123, 255, 0.32);
 }
 a.tag:hover { color: #fff; border-color: var(--blue); }
@@ -290,7 +290,7 @@ a.tag:hover { color: #fff; border-color: var(--blue); }
 .seg button { position: relative; z-index: 1; display: grid; gap: 2px; justify-items: center; padding: 10px 6px; border: 0; background: none; border-radius: var(--r-sm); color: var(--text-2); transition: color 0.25s; min-width: 0; }
 .seg button[aria-checked='true'] { color: #fff; }
 .seg__label { font-weight: 700; font-size: 0.95rem; white-space: nowrap; }
-.seg__sub { font-size: 0.74rem; opacity: 0.8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.seg__sub { font-size: 0.75rem; opacity: 0.8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 
 /* ===== Range slider ===== */
 .range { -webkit-appearance: none; appearance: none; width: 100%; height: 8px; border-radius: 8px; background: linear-gradient(90deg, var(--blue) var(--fill, 50%), rgba(126, 162, 255, 0.2) var(--fill, 50%)); outline-offset: 6px; }

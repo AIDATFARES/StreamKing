@@ -55,9 +55,9 @@ export default function HomePage() {
                 Explore subscription plans <Icon name="arrow" />
               </Link>
               {facts.freeTrial && (
-                <Link href="/free-trial/" className="btn btn--gold btn--lg">
-                  <Icon name="gift" /> Get a free trial
-                </Link>
+                <WhatsAppButton message={whatsappMessages.freeTrial} variant="gold" size="lg">
+                  Get a free trial
+                </WhatsAppButton>
               )}
             </div>
             <ul className="hero__points">
